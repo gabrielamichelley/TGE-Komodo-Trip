@@ -33,15 +33,13 @@
   function log() { if (DEBUG && window.console) console.log.apply(console, ['[TGE]'].concat([].slice.call(arguments))); }
 
   /* ---------- Trip config (prices in USD, per person) ----------
-     sale = Black Friday price until SALE_ENDS, then the normal price.
+     Current "from" prices (twin / with-a-friend price) shown on each trip page.
      Used for ViewContent / Book Now values. Purchases use the REAL amount WeTravel reports. */
   var path = location.pathname.toLowerCase();
-  var SALE_ENDS = Date.UTC(2026, 11, 1, 8, 0, 0);   // 30 Nov 2026 23:59 US Pacific (matches the page schema)
-  var onSale = Date.now() < SALE_ENDS;
   var TRIPS = {
-    maldives: { id: '0360814720', name: 'Maldives Girls Retreat', value: onSale ? 1799 : 2199 },
-    bali:     { id: '6779947278', name: 'ISLAND LIFE Bali',       value: onSale ? 599 : 799 },
-    komodo:   { id: '9867630528', name: 'Becoming HER Komodo',    value: onSale ? 1199 : 1299 }
+    maldives: { id: '0360814720', name: 'Maldives Girls Retreat', value: 1999 },
+    bali:     { id: '6779947278', name: 'ISLAND LIFE Bali',       value: 699 },
+    komodo:   { id: '9867630528', name: 'Becoming HER Komodo',    value: 1199 }
   };
   var tripKey = path.indexOf('maldives') > -1 ? 'maldives'
               : path.indexOf('bali') > -1 ? 'bali'
