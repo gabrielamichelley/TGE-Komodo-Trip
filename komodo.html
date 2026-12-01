@@ -165,25 +165,11 @@ gtag('config', 'AW-18590926472', { allow_enhanced_conversions: true });
      "url": "https://www.thatgirlexperiences.com/komodo.html",
      "price": "1199",
      "priceCurrency": "USD",
-     "priceValidUntil": "2026-11-30",
-     "validThrough": "2026-11-30T23:59:00-08:00",
      "availability": "https://schema.org/InStock",
      "seller": {
       "@id": "https://www.thatgirlexperiences.com/#organization"
      },
-     "description": "Black Friday sale: USD 1,199 per person with code BLACKFRIDAY (ends 30 Nov 2026, 11:59pm PT)"
-    },
-    {
-     "@type": "Offer",
-     "url": "https://www.thatgirlexperiences.com/komodo.html",
-     "price": "1299",
-     "priceCurrency": "USD",
-     "validFrom": "2026-12-01T00:00:00-08:00",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@id": "https://www.thatgirlexperiences.com/#organization"
-     },
-     "description": "From USD 1,299 per person"
+     "description": "From USD 1,199 per person"
     }
    ]
   },
@@ -380,6 +366,11 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
   .hero-divider { width: 1px; height: 40px; background: rgba(201,169,110,0.3); align-self: center; }
   .hero-for { font-size: clamp(0.92rem, 1.8vw, 1rem); font-weight: 400; line-height: 1.8; color: var(--text-dark); max-width: 620px; margin: 0 auto 1.25rem; opacity: 0; animation: fadeUp 0.8s ease 0.9s forwards; background: rgba(255,255,255,0.6); border: 1px solid rgba(201,169,110,0.2); border-radius: 20px; padding: 1.25rem 1.75rem; backdrop-filter: blur(8px); }
   .hero-for strong { color: var(--text-dark); font-weight: 600; }
+  .hero-price { margin: -1.1rem 0 1.75rem; opacity: 0; animation: fadeUp 0.8s ease 1s forwards; }
+  .hero-price-main { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 500; line-height: 1.2; color: var(--text-dark); }
+  .hero-price-main strong { font-weight: 600; color: var(--ocean-deep); }
+  .hero-price-sub { margin-top: 0.3rem; font-size: 0.74rem; letter-spacing: 0.04em; line-height: 1.6; color: var(--text-light); }
+  .hero-price-sub .hero-price-line { display: block; }
   .hero-spots { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rose); font-weight: 500; margin-bottom: 1.75rem; opacity: 0; animation: fadeUp 0.8s ease 0.95s forwards; }
   .hero-cta { display: inline-block; background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: var(--white); border: none; padding: 1rem 2.5rem; font-family: 'Jost', sans-serif; font-size: 0.88rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; border-radius: 60px; cursor: pointer; text-decoration: none; transition: all 0.4s ease; box-shadow: 0 8px 30px rgba(201,169,110,0.3); opacity: 0; animation: fadeUp 0.8s ease 1.05s forwards; }
   .hero-cta:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(201,169,110,0.45); }
@@ -748,19 +739,6 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 }
 @media (prefers-reduced-motion: reduce) { .tge-wa-fab { animation: none; } }
 </style>
-<style id="tge-bf24-css">
-.bf24 { max-width: 620px; margin: 0 auto 1.1rem; padding: 1.1rem 1.25rem; border-radius: 22px; background: linear-gradient(135deg, var(--ocean-deep), var(--ocean) 60%, #5fb0bd); color: #fff; box-shadow: 0 16px 48px rgba(74,155,173,0.22); text-align: center; }
-.bf24[hidden] { display: none !important; }
-.bf24-eyebrow { font-size: 0.66rem; letter-spacing: 0.28em; text-transform: uppercase; font-weight: 600; color: var(--gold-light); }
-.bf24-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 600; line-height: 1.15; margin-top: 0.25rem; }
-.bf24-headline em { color: var(--gold-light); }
-.bf24-ends { font-size: 0.8rem; margin-top: 0.3rem; opacity: 0.95; letter-spacing: 0.04em; }
-.bf24-clock { display: flex; gap: 0.45rem; justify-content: center; margin-top: 0.8rem; }
-.bf24-unit { min-width: 62px; padding: 0.5rem 0.4rem; border-radius: 14px; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); }
-.bf24-unit b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; }
-.bf24-unit span { display: block; font-size: 0.56rem; letter-spacing: 0.18em; text-transform: uppercase; margin-top: 0.25rem; opacity: 0.9; }
-@media (max-width: 640px) { .bf24 { padding: 1rem; } .bf24-unit { min-width: 0; flex: 1; } }
-</style>
 </head>
 <body>
 
@@ -792,43 +770,16 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
     <div class="hero-for">
       <strong>This trip is for:</strong> Women aged 21–49 who love travel, wellness, personal growth, living life to its fullest, want lifelong female friendships & a supportive girls community that builds you up - all while ticking off bucket-list experiences. Come solo or with a friend & step into your dream life.
     </div>
-    <div class="bf24" id="komodoBF24" role="timer" aria-live="off" hidden>
-      <div class="bf24-eyebrow">✦ 24 Hour Black Friday Special ✦</div>
-      <div class="bf24-headline">Komodo Islands from <em>$1,099 USD</em></div>
-      <div class="bf24-ends">Use code: <strong>BFSPECIAL</strong> · TODAY ONLY!</div>
-      <div class="bf24-clock">
-        <div class="bf24-unit"><b data-u="h">00</b><span>Hrs</span></div>
-        <div class="bf24-unit"><b data-u="m">00</b><span>Mins</span></div>
-        <div class="bf24-unit"><b data-u="s">00</b><span>Secs</span></div>
-      </div>
-    </div>
-    <div class="hero-spots" id="komodoBF">✨ BLACK FRIDAY: $1,199 USD with code BLACKFRIDAY (3 left!)</div>
-    <script>(function(){
-      var SPECIAL_END = Date.parse("2026-11-29T11:00:00+11:00"), SALE_END = Date.parse("2026-12-01T07:59:59Z");
-      var old = document.getElementById("komodoBF"), box = document.getElementById("komodoBF24");
-      function pad(n){return (n<10?"0":"")+n;}
-      function tick(){
-        var now = Date.now(), sp = now < SPECIAL_END;
-        if (box) box.hidden = !sp;
-        if (old) old.hidden = sp || now > SALE_END;
-        if (!sp) return false;
-        var t = Math.floor((SPECIAL_END - now)/1000);
-        box.querySelector('[data-u="h"]').textContent = pad(Math.floor(t/3600));
-        box.querySelector('[data-u="m"]').textContent = pad(Math.floor(t%3600/60));
-        box.querySelector('[data-u="s"]').textContent = pad(t%60);
-        return true;
-      }
-      if (tick()) { var iv = setInterval(function(){ if(!tick()) clearInterval(iv); }, 1000); }
-    })();</script>
     <div class="hero-spots">⚡ Limited spots, Private Liveaboard</div>
+    <div class="hero-price"><div class="hero-price-main">From <strong>$1,199 USD</strong> Per Person</div><div class="hero-price-sub"><span class="hero-price-line">May Departure: $1,199 With A Friend · $1,299 Solo</span><span class="hero-price-line">Other Departures: $1,299 With A Friend · $1,399 Solo</span></div></div>
     <button class="wtrvl-checkout_button hero-cta" id="wt-btn-hero" data-env="https://www.wetravel.com" data-version="v0.4" data-uid="2374713" data-uuid="9867630528" href="https://www.wetravel.com/checkout_embed?uuid=9867630528">BOOK NOW</button><button class="wtrvl-download_brochure_button kmd-brochure" id="wetravel_download_brochure_widget_hero" data-env="https://www.wetravel.com" data-version="v0.3" data-uid="2374713" data-uuid="9867630528" href="https://www.wetravel.com/embed/download_brochure?uuid=9867630528">Download Itinerary</button>
-    <button type="button" class="vip-link-sm kmd-wait-desk" data-open-pop>Not ready to book? Join the waitlist</button>
+    <button type="button" class="vip-link-sm kmd-wait-desk" data-open-pop>Not ready to book? Join the Komodo VIP list</button>
   </div>
 </section>
 
 </div>
 
-<div class="m-book-extras" style="padding:0 1.15rem;"><button type="button" class="vip-link-sm" id="komodoInterestLink" data-open-pop>Not ready to book? Register your interest</button><ul class="m-trust-rev"><li>🔒 Secure Payments via WeTravel</li><li>🤍 We don't get paid until after the trip</li></ul><ul class="m-trust"><li>🌟 <a href="https://thatgirlexperiences.com/reviews" target="_blank" rel="noopener">See our 5-Star Reviews</a></li><li>💬 <a href="https://wa.me/61423831882?text=Hey%21%20I%27m%20interested%20in%20the%20Komodo%20Islands%20trip%21%0A%0ATell%20us%20how%20we%20can%20help%20you%3A" target="_blank" rel="noopener">Ask us anything / book a call</a></li></ul></div>
+<div class="m-book-extras" style="padding:0 1.15rem;"><button type="button" class="vip-link-sm" id="komodoInterestLink" data-open-pop>Not ready to book? Join the Komodo VIP list</button><ul class="m-trust-rev"><li>🔒 Secure Payments via WeTravel</li><li>🤍 We don't get paid until after the trip</li></ul><ul class="m-trust"><li>🌟 <a href="https://thatgirlexperiences.com/reviews" target="_blank" rel="noopener">See our 5-Star Reviews</a></li><li>💬 <a href="https://wa.me/61423831882?text=Hey%21%20I%27m%20interested%20in%20the%20Komodo%20Islands%20trip%21%0A%0ATell%20us%20how%20we%20can%20help%20you%3A" target="_blank" rel="noopener">Ask us anything / book a call</a></li></ul></div>
 
 <!-- WELLNESS -->
 <section class="wellness-section" id="wellness">
@@ -1186,7 +1137,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
   <h2 class="final-title reveal">Come Solo. Leave <em>Transformed.</em></h2>
   <p class="final-text reveal">This isn't just a regular girls trip. It's becoming HER - with 7 incredible, supportive women by your side, bucket-list experiences, once-in-a-lifetime core memories, and a step towards your dream life.</p>
   <button class="wtrvl-checkout_button final-btn reveal" id="wt-btn-final" data-env="https://www.wetravel.com" data-version="v0.4" data-uid="2374713" data-uuid="9867630528" href="https://www.wetravel.com/checkout_embed?uuid=9867630528">BOOK NOW →</button>
-  <button type="button" class="vip-link-sm kmd-wait-dark" data-open-pop>Not ready to book? Join the waitlist</button>
+  <button type="button" class="vip-link-sm kmd-wait-dark" data-open-pop>Not ready to book? Join the Komodo VIP list</button>
 </section>
   
 <!-- ITINERARY -->
@@ -1843,7 +1794,7 @@ document.addEventListener('click', function (e) {
 .wtrvl-download_brochure_button.kmd-brochure.on-dark:hover { background: rgba(255,255,255,0.24) !important; border-color: #fff !important; color: #fff !important; }
 .hero .kmd-brochure { opacity: 0; animation: fadeUp 0.8s ease 1.15s forwards; }
 
-/* "Not ready to book? Join the waitlist" links */
+/* "Not ready to book? Join the Komodo VIP list" links */
 .kmd-wait-desk { margin: 0.6rem auto 0 !important; opacity: 0; animation: fadeUp 0.8s ease 1.2s forwards; }
 .kmd-wait-dark { position: relative; z-index: 1; margin: 0.75rem auto 0 !important; color: #fff !important; }
 @media (max-width: 1099px) { .kmd-wait-desk { display: none !important; } }
@@ -1857,7 +1808,7 @@ document.addEventListener('click', function (e) {
   .experience-strip .kmd-brochure, .final-cta-section .kmd-brochure { max-width: 320px; margin: 0.7rem auto 0 !important; }
 }
 
-/* Waitlist popup */
+/* VIP popup */
 .tge-pop { position: fixed; inset: 0; z-index: 10001; display: none; align-items: center; justify-content: center; padding: 1rem; background: rgba(28,43,45,0.55); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
 .tge-pop.open { display: flex; animation: tgePopIn .35s ease; }
 @keyframes tgePopIn { from { opacity: 0; } to { opacity: 1; } }
@@ -1896,39 +1847,39 @@ document.addEventListener('click', function (e) {
   <div class="tge-pop-card">
     <button type="button" class="tge-pop-close" id="tgePopClose" aria-label="Close">×</button>
     <div class="tge-pop-top">
-      <div class="tge-pop-eyebrow">✦ Becoming HER Komodo ✦</div>
-      <h2 class="tge-pop-title" id="tgePopTitle">Join the <em>Waitlist</em> 🌊</h2>
-      <p class="tge-pop-lead">Register your interest & be the first to know when new Komodo dates drop, plus VIP-only discounts & deal drops before anyone else.</p>
+      <div class="tge-pop-eyebrow" id="tgePopEyebrow">✦ Komodo VIP Exclusive ✦</div>
+      <h2 class="tge-pop-title" id="tgePopTitle">GET <em>$100 OFF</em> 🌊</h2>
+      <p class="tge-pop-lead">GET $100 OFF your Komodo trip + VIP discount codes, new dates & deal drops, sent to you before anyone else.</p>
     </div>
     <div class="tge-pop-body">
       <form id="tgePopForm" novalidate>
         <ul>
-          <li>First Access to New Dates & Spots</li>
-          <li>VIP-Only Discounts & Sale Early Access</li>
-          <li>No Spam, Ever. Unsubscribe Anytime</li>
+          <li>VIP-only Discounts Codes & Early Access</li>
+          <li>Trip Updates, New Dates & Spots opening up</li>
+          <li>No spam, ever. Unsubscribe anytime</li>
         </ul>
         <label class="tge-pop-field"><span>First Name</span><input name="name" type="text" autocomplete="given-name" required></label>
         <label class="tge-pop-field"><span>Email</span><input name="email" type="email" autocomplete="email" inputmode="email" required></label>
         <label class="tge-pop-field"><span>WhatsApp (Optional)</span><input name="contact" type="tel" autocomplete="tel" placeholder="+61 400 000 000"></label>
-        <input type="hidden" name="_subject" value="New KOMODO Waitlist / Register Interest Signup — Komodo POPUP">
+        <input type="hidden" name="_subject" value="New Komodo VIP / Mailing List Signup — Komodo POPUP">
         <input type="hidden" name="trip" value="Becoming HER - Sailing Komodo Islands">
-        <input type="hidden" name="list" value="Komodo waitlist + mailing list (new dates, VIP discounts, deal drops)">
+        <input type="hidden" name="list" value="Komodo VIP + mailing list (discounts, new dates, deal drops)">
         <input type="hidden" name="source" value="">
-        <button class="tge-pop-submit" type="submit">Join the Waitlist</button>
+        <button class="tge-pop-submit" type="submit">✦ Join VIP ✦</button>
         <p class="tge-pop-err" id="tgePopErr" hidden>Something went wrong, please try again or message us on WhatsApp.</p>
         <p class="tge-pop-fine">Women only · No commitment</p>
       </form>
       <div class="tge-pop-done" id="tgePopDone" hidden>
-        <h3>You're on the List 🤍</h3>
-        <p>Last step: join our Girls Travel Community on WhatsApp, where new dates, early access & deal drops land first.</p>
-        <a class="tge-pop-wa" href="https://chat.whatsapp.com/InnDUIWP6wHAJ0TmJHZTxu?mode=gi_t" target="_blank" rel="noopener">💬 Join the Girls Community</a>
+        <h3>Use code: KOMODOVIP100</h3>
+        <p>Last step: join the Komodo VIP group chat, where photo sneakpeeks, discount codes & the latest trip updates land first.</p>
+        <a class="tge-pop-wa" href="https://chat.whatsapp.com/InnDUIWP6wHAJ0TmJHZTxu?mode=gi_t" target="_blank" rel="noopener">💬 Join the VIP Group Chat</a>
       </div>
     </div>
   </div>
 </div>
 
 <script>
-/* ===== Komodo waitlist / register interest popup ===== */
+/* ===== Komodo VIP list + mailing popup ===== */
 (function () {
   /* ---- EDIT THESE ---- */
   var FORM_ENDPOINT = window.TGE_LEAD_ENDPOINT; /* now handled by tge-forms.js */
@@ -1969,7 +1920,7 @@ document.addEventListener('click', function (e) {
     autoShown = true; openPop(source);
   }
 
-  document.querySelectorAll('[data-open-pop]').forEach(function (b) { b.addEventListener('click', function () { openPop('waitlist-link'); }); });
+  document.querySelectorAll('[data-open-pop]').forEach(function (b) { b.addEventListener('click', function () { openPop('vip-email-button'); }); });
   document.getElementById('tgePopClose').addEventListener('click', closePop);
   pop.addEventListener('click', function (e) { if (e.target === pop) closePop(); });
   pop.addEventListener('keydown', function (e) {
@@ -1999,7 +1950,7 @@ document.addEventListener('click', function (e) {
       .then(function (r) { if (!r.ok) throw new Error('bad'); return r; })
       .then(function () {
         store.set('tgeKomodoWaitlistJoined', '1');
-        if (window.fbq) fbq('track', 'Lead', { content_name: 'Komodo waitlist' });
+        if (window.fbq) fbq('track', 'Lead', { content_name: 'Komodo VIP / mailing list' });
         if (window.ttq && ttq.track) ttq.track('SubmitForm');
         form.hidden = true; done.hidden = false;
         var a = done.querySelector('a'); if (a) a.focus();

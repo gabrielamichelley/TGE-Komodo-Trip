@@ -204,25 +204,11 @@ gtag('config', 'AW-18590926472', { allow_enhanced_conversions: true });
      "url": "https://www.thatgirlexperiences.com/maldives.html",
      "price": "1999",
      "priceCurrency": "USD",
-     "priceValidUntil": "2026-11-30",
-     "validThrough": "2026-11-30T23:59:00-08:00",
      "availability": "https://schema.org/InStock",
      "seller": {
       "@id": "https://www.thatgirlexperiences.com/#organization"
      },
      "description": "From USD 1,999 per person"
-    },
-    {
-     "@type": "Offer",
-     "url": "https://www.thatgirlexperiences.com/maldives.html",
-     "price": "2199",
-     "priceCurrency": "USD",
-     "validFrom": "2026-12-01T00:00:00-08:00",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@id": "https://www.thatgirlexperiences.com/#organization"
-     },
-     "description": "From USD 2,199 per person"
     }
    ]
   },
@@ -276,25 +262,11 @@ gtag('config', 'AW-18590926472', { allow_enhanced_conversions: true });
      "url": "https://www.thatgirlexperiences.com/maldives.html",
      "price": "1999",
      "priceCurrency": "USD",
-     "priceValidUntil": "2026-11-30",
-     "validThrough": "2026-11-30T23:59:00-08:00",
      "availability": "https://schema.org/InStock",
      "seller": {
       "@id": "https://www.thatgirlexperiences.com/#organization"
      },
      "description": "From USD 1,999 per person"
-    },
-    {
-     "@type": "Offer",
-     "url": "https://www.thatgirlexperiences.com/maldives.html",
-     "price": "2199",
-     "priceCurrency": "USD",
-     "validFrom": "2026-12-01T00:00:00-08:00",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@id": "https://www.thatgirlexperiences.com/#organization"
-     },
-     "description": "From USD 2,199 per person"
     }
    ]
   },
@@ -331,25 +303,11 @@ gtag('config', 'AW-18590926472', { allow_enhanced_conversions: true });
      "url": "https://www.thatgirlexperiences.com/maldives.html",
      "price": "1999",
      "priceCurrency": "USD",
-     "priceValidUntil": "2026-11-30",
-     "validThrough": "2026-11-30T23:59:00-08:00",
      "availability": "https://schema.org/InStock",
      "seller": {
       "@id": "https://www.thatgirlexperiences.com/#organization"
      },
      "description": "From USD 1,999 per person"
-    },
-    {
-     "@type": "Offer",
-     "url": "https://www.thatgirlexperiences.com/maldives.html",
-     "price": "2199",
-     "priceCurrency": "USD",
-     "validFrom": "2026-12-01T00:00:00-08:00",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@id": "https://www.thatgirlexperiences.com/#organization"
-     },
-     "description": "From USD 2,199 per person"
     }
    ]
   },
@@ -1061,6 +1019,9 @@ section { padding: 4.5rem 2rem; position: relative; }
 .hero-detail { background: var(--glass); border: 1px solid var(--hair); border-radius: 18px; padding: 1rem 1.2rem; }
 .hero-detail-value { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; font-weight: 600; line-height: 1; color: var(--ocean-deep); }
 .hero-detail-label { margin-top: 0.35rem; font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-light); }
+.hero-detail-price .hero-detail-value { font-size: 2rem; white-space: nowrap; }
+.hero-detail-price .hero-detail-label { letter-spacing: 0.12em; }
+.hero-detail-sub { margin-top: 0.3rem; font-size: 0.7rem; letter-spacing: 0.06em; font-weight: 500; color: var(--ocean-deep); }
 .hero-divider { display: none; }
 .hero-for { position: relative; margin: 0 0 1.25rem; padding: 1.35rem 1.5rem 1.35rem 4.1rem; border-radius: 22px; background: linear-gradient(135deg, #fff 0%, var(--cream-warm) 50%, var(--teal-soft) 100%); border: 1.5px solid rgba(201,169,110,0.45); box-shadow: 0 10px 34px rgba(201,169,110,0.16); font-size: 0.98rem; line-height: 1.75; }
 .hero-for::before { content: '✦'; position: absolute; left: 1.2rem; top: 1.2rem; width: 2.1rem; height: 2.1rem; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #fff; font-size: 0.95rem; box-shadow: var(--shadow-cta); }
@@ -1074,6 +1035,8 @@ section { padding: 4.5rem 2rem; position: relative; }
   .trip-overview .hero-location { font-size: 1.15rem; }
   .hero-detail { padding: 0.8rem; text-align: center; }
   .hero-detail-value { font-size: 2rem; }
+  .hero-detail-price .hero-detail-value { font-size: 1.45rem; }
+  .hero-detail-sub { font-size: 0.64rem; }
   .hero-for { padding: 3.6rem 1.15rem 1.2rem; }
   .hero-for::before { left: 1.15rem; top: 1.1rem; }
   .overview-ctas > * { flex: 1 1 100%; }
@@ -1425,22 +1388,8 @@ html, body { overflow-x: hidden; }
 </style>
 
 <style id="tge-bf-vip-css">
-/* ===== Black Friday countdown + Maldives VIP list + mailing popup (added on top) ===== */
-[data-bfv][hidden]{display:none !important}
-.bf-banner { margin: 0 0 1.4rem; padding: 1.1rem 1.25rem; border-radius: 22px; background: linear-gradient(135deg, var(--ocean-deep), var(--ocean) 60%, var(--teal)); color: #fff; box-shadow: 0 16px 48px rgba(74,155,173,0.18); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.9rem 1.25rem; }
-.bf-banner[hidden], .bf-chip[hidden] { display: none !important; }
+/* ===== Maldives VIP list + mailing popup (added on top) ===== */
 .bf-eyebrow { font-size: 0.66rem; letter-spacing: 0.28em; text-transform: uppercase; font-weight: 600; color: var(--gold-light); }
-.bf-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 600; line-height: 1.15; margin-top: 0.2rem; }
-.bf-headline s { opacity: 0.75; font-weight: 500; }
-.bf-headline em { color: var(--gold-light); }
-.bf-ends { font-size: 0.74rem; opacity: 0.92; margin-top: 0.25rem; }
-.bf-clock { display: flex; gap: 0.45rem; }
-.bf-unit { min-width: 58px; padding: 0.5rem 0.4rem; border-radius: 14px; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); text-align: center; }
-.bf-unit b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; }
-.bf-unit span { display: block; font-size: 0.56rem; letter-spacing: 0.18em; text-transform: uppercase; margin-top: 0.25rem; opacity: 0.9; }
-.bf-chip { margin: 0.35rem 0 0.2rem; padding: 0.55rem 0.8rem; border-radius: 14px; background: linear-gradient(135deg, var(--cream-warm), var(--teal-soft)); border: 1px solid var(--hair-2); font-size: 0.74rem; line-height: 1.45; color: var(--text-dark); }
-.bf-chip strong { color: var(--ocean-deep); }
-.bf-chip .bf-mini { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--rose-text); }
 .vip-link-sm { display: block; margin-top: 0.15rem; text-align: center; font-size: 0.76rem; color: var(--ocean-deep); text-underline-offset: 3px; background: none; border: 0; cursor: pointer; width: 100%; min-height: 40px; font-family: inherit; text-decoration: underline; }
 .vip-section { padding: 3rem 0 0.5rem; }
 .vip-card { border-radius: var(--r-big); padding: 2.25rem 2rem; background: linear-gradient(135deg, var(--cream-warm), var(--teal-soft) 55%, var(--lagoon)); border: 1px solid var(--hair); box-shadow: 0 20px 60px rgba(74,155,173,0.1); text-align: center; }
@@ -1481,9 +1430,6 @@ html, body { overflow-x: hidden; }
 .tge-pop-done h3 { margin: 0 0 0.4rem; font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; font-weight: 600; }
 .tge-pop-done p { margin: 0 0 1.1rem; font-size: 0.9rem; line-height: 1.6; }
 @media (max-width: 640px) {
-  .bf-banner { padding: 1rem; }
-  .bf-unit { min-width: 0; flex: 1; }
-  .bf-clock { width: 100%; }
   .vip-card { padding: 1.75rem 1.15rem; }
 }
 </style>
@@ -1637,6 +1583,8 @@ html, body { overflow-x: hidden; }
 <div class="hero-detail"><div class="hero-detail-value">10</div><div class="hero-detail-label">Days</div></div>
 <div class="hero-divider"></div>
 <div class="hero-detail"><div class="hero-detail-value">30+</div><div class="hero-detail-label">Activities & Inclusions</div></div>
+<div class="hero-divider"></div>
+<div class="hero-detail hero-detail-price"><div class="hero-detail-value">$1,999</div><div class="hero-detail-label">From · With A Friend</div><div class="hero-detail-sub">$2,299 Solo</div></div>
 </div>
   <div class="hero-for">
 <strong>This trip is for:</strong> Girls who love bucket-list adventures, turquoise waters, white-sand beaches, magical sunsets, island life, female friendships & unreal experiences. <strong>If you've been dreaming of a Maldives trip, white-sand beaches, crystal-clear waters, magical sunsets, world-class reefs, and bucket-list experiences, this one's for you.</strong>
@@ -2885,11 +2833,9 @@ window.TGE_MOMENTS = [
 </div>
 
 <script>
-/* ===== Black Friday countdown + Maldives VIP list + mailing popup ===== */
+/* ===== Maldives VIP list + mailing popup ===== */
 (function () {
   /* ---- EDIT THESE ---- */
-  var SALE_END_UTC  = '2026-12-01T07:59:59Z';   // = Mon 30 Nov 2026, 11:59:59pm US Pacific (= Tue 1 Dec, 6:59pm Sydney)
-  var FULL_PRICE    = '$2,299';                 // the price after the sale
   var VIP_WA_LINK   = 'https://chat.whatsapp.com/EvqHylttAvQ6Jb2WCBoGRQ';
   var FORM_ENDPOINT = window.TGE_LEAD_ENDPOINT; /* now handled by tge-forms.js */
   var POPUP_DELAY_S = 15;                       // auto-open after this many seconds (or 55% scroll / exit intent)
@@ -2898,64 +2844,10 @@ window.TGE_MOMENTS = [
 
   var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
                 set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
-  var end = new Date(SALE_END_UTC).getTime();
-  var banner = document.getElementById('bfBanner'), chip = document.getElementById('bfChip');
-  /* 24-hour special: shows the BFSPECIAL price, then everything reverts to the normal Black Friday banner */
-  var SPECIAL_END = new Date('2026-11-29T11:00:00+11:00').getTime();
-  var spBanner = document.getElementById('bfBannerSpecial'), spChip = document.getElementById('bfChipSpecial');
-  function isSpecial() { return Date.now() < SPECIAL_END; }
-  function applyVariant() {
-    var sp = isSpecial();
-    document.querySelectorAll('[data-bfv]').forEach(function (el) {
-      if (el.id === 'bfBannerSpecial' || el.id === 'bfChipSpecial' || el.id === 'bfBanner') return;
-      el.hidden = (el.getAttribute('data-bfv') === 'special') !== sp;
-    });
-  }
-  applyVariant();
-  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
-
-  document.querySelectorAll('.bf-full').forEach(function (el) { el.textContent = FULL_PRICE; });
   document.querySelectorAll('[data-vip-wa]').forEach(function (a) {
     a.href = VIP_WA_LINK;
     a.addEventListener('click', function () { if (window.fbq) fbq('trackCustom', 'JoinMaldivesVIP'); });
   });
-
-  try {
-    var endTxt = new Date(end).toLocaleString(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
-    document.querySelectorAll('.bf-endtime').forEach(function (el) { el.textContent = '30 Nov, 11:59pm PT (Your Time: ' + endTxt + ')'; });
-  } catch (e) {}
-
-  function tick() {
-    applyVariant();
-    var sp = isSpecial();
-    if (sp) {
-      var sl = SPECIAL_END - Date.now();
-      var sh = Math.floor(sl / 3600000), sm = Math.floor(sl / 60000) % 60, ss = Math.floor(sl / 1000) % 60;
-      if (banner) banner.hidden = true; if (chip) chip.hidden = true;
-      if (spBanner) {
-        spBanner.hidden = false;
-        spBanner.querySelector('[data-u="h"]').textContent = pad(sh);
-        spBanner.querySelector('[data-u="m"]').textContent = pad(sm);
-        spBanner.querySelector('[data-u="s"]').textContent = pad(ss);
-      }
-      if (spChip) { spChip.hidden = false; spChip.querySelector('.bf-mini').textContent = pad(sh) + 'h ' + pad(sm) + 'm ' + pad(ss) + 's'; }
-      return true;
-    }
-    if (spBanner) spBanner.hidden = true; if (spChip) spChip.hidden = true;
-    var left = end - Date.now();
-    if (left <= 0) { if (banner) banner.hidden = true; if (chip) chip.hidden = true; return false; }
-    var d = Math.floor(left / 86400000), h = Math.floor(left / 3600000) % 24, m = Math.floor(left / 60000) % 60, s = Math.floor(left / 1000) % 60;
-    if (banner) {
-      banner.hidden = false;
-      banner.querySelector('[data-u="d"]').textContent = d;
-      banner.querySelector('[data-u="h"]').textContent = pad(h);
-      banner.querySelector('[data-u="m"]').textContent = pad(m);
-      banner.querySelector('[data-u="s"]').textContent = pad(s);
-    }
-    if (chip) { chip.hidden = false; chip.querySelector('.bf-mini').textContent = d + 'd ' + pad(h) + 'h ' + pad(m) + 'm ' + pad(s) + 's'; }
-    return true;
-  }
-  if (tick()) { var t = setInterval(function () { if (!tick()) clearInterval(t); }, 1000); }
 
   /* ---- popup ---- */
   var pop = document.getElementById('tgePop'), form = document.getElementById('tgePopForm');
@@ -2963,7 +2855,6 @@ window.TGE_MOMENTS = [
   var lastFocus = null, autoShown = false;
   var joined = function () { return store.get('tgeMaldivesVipJoined') === '1'; };
   var snoozed = function () { var t = parseInt(store.get('tgeMaldivesPopSnooze') || '0', 10); return Date.now() < t; };
-  if (end > Date.now()) { document.getElementById('tgePopEyebrow').textContent = '✦ Maldives VIP Exclusive ✦'; }
 
   function openPop(source) {
     if (!pop || pop.classList.contains('open')) return;
