@@ -1132,44 +1132,6 @@ html, body { overflow-x: hidden; }
 }
 @media (prefers-reduced-motion: reduce) { .tge-wa-fab { animation: none; } }
 </style>
-<style id="tge-bf-css">
-/* ===== Black Friday 24-hour popup ===== */
-.bf-pop { position: fixed; inset: 0; z-index: 10002; display: none; align-items: center; justify-content: center; padding: 1rem; background: rgba(28,43,45,0.62); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); }
-.bf-pop.open { display: flex; animation: tgePopIn .35s ease; }
-.bf-card { position: relative; width: min(400px, 100%); max-height: calc(100vh - 2rem); overflow: auto; border-radius: 24px; background: var(--cream); box-shadow: 0 30px 80px rgba(0,0,0,0.3); text-align: center; }
-.bf-top { padding: 1.1rem 1.2rem 0.95rem; color: #fff; background: linear-gradient(160deg, var(--ocean-light), var(--ocean) 55%, var(--ocean-deep)); }
-.bf-eyebrow { font-size: 0.68rem; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 600; color: var(--gold-light); }
-.bf-title { margin: 0 0 0.6rem; padding: 0 1.4rem; font-family: 'Cormorant Garamond', serif; font-size: clamp(1.45rem, 6vw, 1.85rem); font-weight: 700; line-height: 1.05; text-transform: uppercase; letter-spacing: 0.01em; }
-.bf-title em { display: block; font-style: normal; color: var(--gold-light); }
-.bf-timer { display: flex; justify-content: center; align-items: flex-start; gap: 0.35rem; }
-.bf-t { min-width: 50px; padding: 0.35rem 0.25rem 0.3rem; border-radius: 12px; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); }
-.bf-t b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
-.bf-t span { display: block; margin-top: 0.15rem; font-size: 0.5rem; letter-spacing: 0.18em; text-transform: uppercase; }
-.bf-colon { align-self: center; font-size: 1.1rem; font-weight: 600; opacity: 0.7; padding-bottom: 0.7rem; }
-.bf-body { padding: 0.9rem 1.1rem 1.1rem; }
-.bf-offers { display: grid; gap: 0.4rem; margin-bottom: 0.8rem; }
-.bf-offer { display: flex; align-items: baseline; justify-content: space-between; gap: 0.6rem; padding: 0.55rem 0.9rem; border-radius: 14px; background: #fff; border: 1px solid var(--hair-2); text-decoration: none; color: var(--text-dark); }
-.bf-offer-name { display: block; text-align: left; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-light); }
-.bf-offer-price { display: block; white-space: nowrap; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 700; line-height: 1.1; }
-.bf-offer-price small { font-family: 'Jost', sans-serif; font-size: 0.62rem; font-weight: 500; letter-spacing: 0.1em; }
-.bf-code-label { font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: var(--text-light); margin-bottom: 0.3rem; }
-.bf-code { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 38px; padding: 0 1rem; border-radius: 50px; border: 2px dashed var(--gold); background: #fff; font-family: 'Jost', sans-serif; font-size: 0.9rem; font-weight: 600; letter-spacing: 0.14em; color: var(--text-dark); cursor: pointer; }
-.bf-code em { font-style: normal; font-size: 0.56rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ocean-deep); }
-.bf-today { margin: 0.6rem 0 0.6rem; font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ocean-deep); }
-.bf-cta { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 50px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #fff; text-decoration: none; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; box-shadow: 0 8px 26px rgba(201,169,110,0.35); }
-.bf-vip { margin-top: 0.8rem; padding-top: 0.75rem; border-top: 1px solid var(--hair-2); }
-.bf-vip-label { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: var(--text-light); margin-bottom: 0.5rem; }
-.bf-vip-row { display: flex; gap: 0.5rem; }
-.bf-vip-row input { flex: 1; min-width: 0; box-sizing: border-box; min-height: 46px; padding: 0 1rem; border-radius: 50px; border: 1px solid var(--hair-2); background: #fff; font-family: 'Jost', sans-serif; font-size: 16px; color: var(--text-dark); }
-.bf-vip-btn { min-height: 46px; padding: 0 1.2rem; border-radius: 50px; border: 0; background: var(--ocean-deep); color: #fff; font-family: 'Jost', sans-serif; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; }
-.bf-vip-btn[disabled] { opacity: 0.6; }
-.bf-vip-msg { margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--ocean-deep); }
-.bf-vip-msg.err { color: #b5523b; }
-.bf-vip-msg a { color: var(--ocean-deep); font-weight: 600; }
-.bf-close { position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; border-radius: 50px; border: 0; background: rgba(255,255,255,0.25); color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; }
-@media (max-width: 420px) { .bf-t { min-width: 58px; } .bf-t b { font-size: 1.8rem; } }
-@media (prefers-reduced-motion: reduce) { .bf-pop.open { animation: none; } }
-</style>
 </head>
 <body class="home">
 
@@ -2060,7 +2022,6 @@ document.addEventListener('click', function (e) {
   }
   function autoOpen(source) {
     if (autoShown || joined() || snoozed()) return;
-    var bf = document.getElementById('bfPop'); if (bf && bf.classList.contains('open')) return;
     /* don't interrupt someone who has already opened the WeTravel booking pop-up */
     if (document.querySelector('iframe.wtrvl-ifrm')) return;
     autoShown = true; openPop(source);
@@ -2102,123 +2063,6 @@ document.addEventListener('click', function (e) {
       .catch(function () { err.hidden = false; })
       .then(function () { btn.disabled = false; });
   });
-})();
-</script>
-<div class="bf-pop" id="bfPop" role="dialog" aria-modal="true" aria-labelledby="bfTitle" aria-hidden="true">
-  <div class="bf-card">
-    <button type="button" class="bf-close" id="bfClose" aria-label="Close">×</button>
-    <div class="bf-top">
-      <h2 class="bf-title" id="bfTitle">24 Hour <em>Black Friday Special</em></h2>
-      <div class="bf-timer" id="bfTimer" role="timer" aria-label="Time left on the Black Friday special">
-        <div class="bf-t"><b id="bfH">24</b><span>Hours</span></div><div class="bf-colon">:</div>
-        <div class="bf-t"><b id="bfM">00</b><span>Mins</span></div><div class="bf-colon">:</div>
-        <div class="bf-t"><b id="bfS">00</b><span>Secs</span></div>
-      </div>
-    </div>
-    <div class="bf-body">
-      <div class="bf-offers">
-        <a class="bf-offer" href="bali.html"><span class="bf-offer-name">Island Life Girls Trip</span><span class="bf-offer-price">$599 <small>USD</small></span></a>
-        <a class="bf-offer" href="maldives.html"><span class="bf-offer-name">Maldives Girls Retreat</span><span class="bf-offer-price">$1799 <small>USD</small></span></a>
-        <a class="bf-offer" href="komodo.html"><span class="bf-offer-name">Komodo Islands &middot; From</span><span class="bf-offer-price">$1099 <small>USD</small></span></a>
-      </div>
-      <div class="bf-code-label">Use code</div>
-      <button type="button" class="bf-code" id="bfCode" aria-label="Copy code BFSPECIAL">BFSPECIAL <em id="bfCopied">Tap to copy</em></button>
-      <div class="bf-today">Today Only!</div>
-      <a class="bf-cta" href="#trips" id="bfCta">See The Trips</a>
-      <form class="bf-vip" id="bfVipForm" novalidate>
-        <div class="bf-vip-label">Not ready to book? Join the VIP list</div>
-        <div class="bf-vip-row">
-          <input type="email" name="email" placeholder="Your email" autocomplete="email" aria-label="Your email" required>
-          <button type="submit" class="bf-vip-btn">Join VIP</button>
-        </div>
-        <input type="hidden" name="_subject" value="New VIP / Mailing List Signup — HOMEPAGE BLACK FRIDAY POPUP">
-        <input type="hidden" name="trip" value="All trips (homepage)">
-        <input type="hidden" name="list" value="TGE VIP + mailing list (special discounts, new dates, deal drops)">
-        <input type="hidden" name="source" value="black-friday-popup">
-        <p class="bf-vip-msg" id="bfVipMsg" role="status" hidden></p>
-      </form>
-    </div>
-  </div>
-</div>
-<script>
-/* ===== Black Friday 24-hour popup + countdown =====
-   Fixed deadline (same for every visitor). To change it, edit BF_END below.
-   After the deadline the popup never opens again. */
-(function () {
-  var BF_END = new Date('2026-11-29T11:00:00+11:00').getTime();
-  var SNOOZE_HOURS = 1;
-  var pop = document.getElementById('bfPop');
-  if (!pop || Date.now() >= BF_END) return;
-  var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-                set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
-  var H = document.getElementById('bfH'), M = document.getElementById('bfM'), S = document.getElementById('bfS');
-  var lastFocus = null, timer = null;
-  function pad(n) { return (n < 10 ? '0' : '') + n; }
-  function tick() {
-    var left = Math.max(0, BF_END - Date.now()), t = Math.floor(left / 1000);
-    H.textContent = pad(Math.floor(t / 3600)); M.textContent = pad(Math.floor(t % 3600 / 60)); S.textContent = pad(t % 60);
-    if (left <= 0) { clearInterval(timer); closePop(true); }
-  }
-  function openPop() {
-    if (pop.classList.contains('open')) return;
-    var vip = document.getElementById('tgePop'); if (vip && vip.classList.contains('open')) return;
-    lastFocus = document.activeElement;
-    pop.classList.add('open'); pop.setAttribute('aria-hidden', 'false');
-    document.documentElement.style.overflow = 'hidden';
-    tick(); timer = setInterval(tick, 1000);
-    setTimeout(function () { document.getElementById('bfCta').focus(); }, 60);
-  }
-  function closePop(noSnooze) {
-    pop.classList.remove('open'); pop.setAttribute('aria-hidden', 'true');
-    document.documentElement.style.overflow = '';
-    clearInterval(timer);
-    if (noSnooze !== true) store.set('tgeBfSnooze', String(Date.now() + SNOOZE_HOURS * 3600000));
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
-  }
-  document.getElementById('bfClose').addEventListener('click', function () { closePop(); });
-  /* trip offers: go straight to that trip's page */
-  Array.prototype.forEach.call(pop.querySelectorAll('.bf-offer'), function (a) {
-    a.addEventListener('click', function (e) { e.preventDefault(); var h = a.getAttribute('href'); closePop(true); window.location.href = h; });
-  });
-  /* VIP email form */
-  var vf = document.getElementById('bfVipForm'), vm = document.getElementById('bfVipMsg');
-  if (vf) vf.addEventListener('submit', function (e) {
-    e.preventDefault(); vm.hidden = true; vm.className = 'bf-vip-msg';
-    var em = vf.querySelector('[name="email"]');
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())) { em.focus(); vm.textContent = 'Please enter a valid email.'; vm.className = 'bf-vip-msg err'; vm.hidden = false; return; }
-    var btn = vf.querySelector('.bf-vip-btn'); btn.disabled = true;
-    if (!window.tgeSendLead) { vm.textContent = 'Something went wrong, please try again.'; vm.className = 'bf-vip-msg err'; vm.hidden = false; btn.disabled = false; return; }
-    window.tgeSendLead(new FormData(vf), 'home-popup')
-      .then(function (r) { if (!r.ok) throw new Error('bad'); })
-      .then(function () {
-        store.set('tgeHomeVipJoined', '1');
-        if (window.fbq) fbq('track', 'Lead', { content_name: 'Homepage VIP / mailing list (BF popup)' });
-        if (window.ttq && ttq.track) ttq.track('SubmitForm');
-        vf.querySelector('.bf-vip-row').hidden = true;
-        vm.innerHTML = 'You\u2019re on the VIP list \ud83e\udd0d <a href="https://chat.whatsapp.com/Hr1drTOB4wj8vKOVcLDvaB" target="_blank" rel="noopener">Join our Girls Group Chat</a>';
-        vm.hidden = false;
-      })
-      .catch(function () { vm.textContent = 'Something went wrong, please try again or message us on WhatsApp.'; vm.className = 'bf-vip-msg err'; vm.hidden = false; })
-      .then(function () { btn.disabled = false; });
-  });
-  document.getElementById('bfCta').addEventListener('click', function () { closePop(); });
-  pop.addEventListener('click', function (e) { if (e.target === pop) closePop(); });
-  pop.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') { closePop(); return; }
-    if (e.key !== 'Tab') return;
-    var f = Array.prototype.filter.call(pop.querySelectorAll('button, a[href]'), function (el) { return el.offsetParent !== null; });
-    if (!f.length) return;
-    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
-    else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
-  });
-  document.getElementById('bfCode').addEventListener('click', function () {
-    var note = document.getElementById('bfCopied');
-    function ok() { note.textContent = 'Copied!'; setTimeout(function () { note.textContent = 'Tap to copy'; }, 2000); }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('BFSPECIAL').then(ok, function () {});
-    else { var t = document.createElement('textarea'); t.value = 'BFSPECIAL'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); ok(); } catch (e) {} document.body.removeChild(t); }
-  });
-  var snoozeUntil = parseInt(store.get('tgeBfSnooze') || '0', 10);
-  if (Date.now() >= snoozeUntil) setTimeout(openPop, 1500);
 })();
 </script>
 <script src="/tge-tracking.js" defer></script>
