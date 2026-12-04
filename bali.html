@@ -163,13 +163,14 @@ gtag('config', 'AW-18590926472', { allow_enhanced_conversions: true });
     {
      "@type": "Offer",
      "url": "https://www.thatgirlexperiences.com/bali.html",
-     "price": "699",
+     "price": "649",
      "priceCurrency": "USD",
+     "priceValidUntil": "2026-12-18",
      "availability": "https://schema.org/InStock",
      "seller": {
       "@id": "https://www.thatgirlexperiences.com/#organization"
      },
-     "description": "From USD 699 per person"
+     "description": "On sale from USD 649 per person (USD 649 with a friend, USD 699 solo) until 18 Dec 2026"
     }
    ]
   },
@@ -221,13 +222,14 @@ gtag('config', 'AW-18590926472', { allow_enhanced_conversions: true });
     {
      "@type": "Offer",
      "url": "https://www.thatgirlexperiences.com/bali.html",
-     "price": "699",
+     "price": "649",
      "priceCurrency": "USD",
+     "priceValidUntil": "2026-12-18",
      "availability": "https://schema.org/InStock",
      "seller": {
       "@id": "https://www.thatgirlexperiences.com/#organization"
      },
-     "description": "From USD 699 total for 8 days"
+     "description": "On sale from USD 649 total for 8 days (USD 649 with a friend, USD 699 solo) until 18 Dec 2026"
     }
    ]
   },
@@ -262,13 +264,14 @@ gtag('config', 'AW-18590926472', { allow_enhanced_conversions: true });
     {
      "@type": "Offer",
      "url": "https://www.thatgirlexperiences.com/bali.html",
-     "price": "699",
+     "price": "649",
      "priceCurrency": "USD",
+     "priceValidUntil": "2026-12-18",
      "availability": "https://schema.org/InStock",
      "seller": {
       "@id": "https://www.thatgirlexperiences.com/#organization"
      },
-     "description": "From USD 699 total for 8 days"
+     "description": "On sale from USD 649 total for 8 days (USD 649 with a friend, USD 699 solo) until 18 Dec 2026"
     }
    ]
   },
@@ -303,13 +306,14 @@ gtag('config', 'AW-18590926472', { allow_enhanced_conversions: true });
     {
      "@type": "Offer",
      "url": "https://www.thatgirlexperiences.com/bali.html",
-     "price": "699",
+     "price": "649",
      "priceCurrency": "USD",
+     "priceValidUntil": "2026-12-18",
      "availability": "https://schema.org/InStock",
      "seller": {
       "@id": "https://www.thatgirlexperiences.com/#organization"
      },
-     "description": "From USD 699 total for 8 days"
+     "description": "On sale from USD 649 total for 8 days (USD 649 with a friend, USD 699 solo) until 18 Dec 2026"
     }
    ]
   },
@@ -1305,6 +1309,26 @@ html, body { overflow-x: hidden; }
 
 <style id="tge-bf-vip-css">
 /* ===== Island Life VIP list + mailing popup (added on top) ===== */
+/* --- Island Life sale timer (ends 18 Dec 2026) --- */
+.bf-banner { margin: 0 0 1.4rem; padding: 1.1rem 1.25rem; border-radius: 22px; background: linear-gradient(135deg, var(--ocean-deep), var(--ocean) 60%, var(--teal)); color: #fff; box-shadow: 0 16px 48px rgba(74,155,173,0.18); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.9rem 1.25rem; }
+.bf-banner[hidden], .bf-chip[hidden] { display: none !important; }
+.bf-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 600; line-height: 1.15; margin-top: 0.2rem; }
+.bf-headline s { opacity: 0.75; font-weight: 500; }
+.bf-headline em { color: var(--gold-light); }
+.bf-ends { font-size: 0.74rem; opacity: 0.92; margin-top: 0.25rem; }
+.bf-ends strong { color: #fff; }
+.bf-clock { display: flex; gap: 0.45rem; }
+.bf-unit { min-width: 58px; padding: 0.5rem 0.4rem; border-radius: 14px; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); text-align: center; }
+.bf-unit b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; }
+.bf-unit span { display: block; font-size: 0.56rem; letter-spacing: 0.18em; text-transform: uppercase; margin-top: 0.25rem; opacity: 0.9; }
+.bf-chip { margin: 0.35rem 0 0.2rem; padding: 0.55rem 0.8rem; border-radius: 14px; background: linear-gradient(135deg, var(--cream-warm), var(--teal-soft)); border: 1px solid var(--hair-2); font-size: 0.74rem; line-height: 1.45; color: var(--text-dark); }
+.bf-chip strong { color: var(--ocean-deep); }
+.bf-chip .bf-mini { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--rose-text); }
+@media (max-width: 640px) {
+  .bf-banner { padding: 1rem; }
+  .bf-unit { min-width: 0; flex: 1; }
+  .bf-clock { width: 100%; }
+}
 .bf-eyebrow { font-size: 0.66rem; letter-spacing: 0.28em; text-transform: uppercase; font-weight: 600; color: var(--gold-light); }
 .vip-link-sm { display: block; margin-top: 0.15rem; text-align: center; font-size: 0.76rem; color: var(--ocean-deep); text-underline-offset: 3px; background: none; border: 0; cursor: pointer; width: 100%; min-height: 40px; font-family: inherit; text-decoration: underline; }
 .vip-section { padding: 3rem 0 0.5rem; }
@@ -1474,11 +1498,25 @@ html, body { overflow-x: hidden; }
 <div class="hero-divider"></div>
 <div class="hero-detail"><div class="hero-detail-value">3</div><div class="hero-detail-label">Islands</div></div>
 <div class="hero-divider"></div>
-<div class="hero-detail hero-detail-price"><div class="hero-detail-value">From $699</div><div class="hero-detail-label">total</div><div class="hero-detail-sub">From $87 a day</div></div>
+<div class="hero-detail hero-detail-price"><div class="hero-detail-value">From $649</div><div class="hero-detail-label">total</div><div class="hero-detail-sub">From $81 a day</div></div>
 </div>
   <div class="hero-for">
 <strong>This trip is for:</strong> Girls who love travel, bucket-list adventures, new experiences, core memories, island life, the ocean, female friendships &amp; a supportive girls community that builds you up. <strong>3 ISLANDS, ONE TRIP OF A LIFETIME.</strong>
 </div>
+  <div class="bf-banner" id="saleBanner" hidden>
+    <div>
+      <div class="bf-eyebrow">✦ Island Life Sale ✦</div>
+      <div class="bf-headline"><s>$899</s> → <em>$649</em> total</div>
+      <div class="bf-ends"><strong>$649 USD</strong> if you come with a friend · <strong>$699 USD</strong> if you come solo</div>
+      <div class="bf-ends">Sale ends 18 Dec, 11:59pm Sydney time<span class="sale-endtime"></span></div>
+    </div>
+    <div class="bf-clock" role="timer" aria-live="off" aria-label="Time left in the Island Life sale">
+      <div class="bf-unit"><b data-u="d">0</b><span>Days</span></div>
+      <div class="bf-unit"><b data-u="h">00</b><span>Hrs</span></div>
+      <div class="bf-unit"><b data-u="m">00</b><span>Mins</span></div>
+      <div class="bf-unit"><b data-u="s">00</b><span>Secs</span></div>
+    </div>
+  </div>
   <div class="overview-ctas"><button class="wtrvl-checkout_button hero-cta" id="wetravel_button_widget" data-env="https://www.wetravel.com" data-version="v0.4" data-uid="2374713" data-uuid="6779947278" href="https://www.wetravel.com/checkout_embed?uuid=6779947278">BOOK NOW</button><button class="wtrvl-download_brochure_button" id="wetravel_download_brochure_widget" data-env="https://www.wetravel.com" data-version="v0.3" data-uid="2374713" data-uuid="6779947278" href="https://www.wetravel.com/embed/download_brochure?uuid=6779947278">Download Itinerary</button></div>
    <div class="m-book-extras"><button type="button" class="vip-link-sm" data-open-pop>Not ready to book? Join the ISLAND LIFE VIP list</button></div> 
  <div class="overview-reviews"><script src="https://cdn.wetravel.com/widgets/embed_reviews.js" id="wetravel_review_widget" data-env="https://www.wetravel.com" data-version="v0.3" data-userslug="that-girl-experiences" data-uid="2374713" data-showstars="true" data-showcount="false" data-name="WeTravel Review Widget"></script></div><ul class="m-trust-rev"><li>🔒 Secure Payments via WeTravel</li><li>🌟 <a href="https://thatgirlexperiences.com/reviews" target="_blank" rel="noopener">See our 5-Star Reviews</a></li></ul>
@@ -1794,7 +1832,7 @@ html, body { overflow-x: hidden; }
 <div class="stay-card stay-card-nophoto reveal">
 <div class="stay-body">
 <div class="stay-island">Bali · 3 nights</div>
-<div class="stay-name">Hotel in Bali</div>
+<div class="stay-name">Hotel in Seminyak/Canggu</div>
 </div>
 </div>
 <div class="stay-card stay-card-nophoto reveal">
@@ -2329,7 +2367,7 @@ html, body { overflow-x: hidden; }
 </div>
 <div class="faq-item reveal">
 <div class="faq-question">How much is the trip all-in?<svg class="faq-arrow" fill="none" height="8" viewbox="0 0 14 8" width="14"><path d="M1 1l6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg></div>
-<div class="faq-answer"><div class="faq-answer-text">The current price for the ISLAND LIFE Girls Trip is <strong>from $699 USD</strong> and includes everything in the itinerary and all the inclusions listed above. The deposit to secure your spot is $50 USD. You can pay the remainder in 4 payments/instalments at no additional costs before your trip departure via WeTravel.</div></div>
+<div class="faq-answer"><div class="faq-answer-text">The ISLAND LIFE Girls Trip is currently <strong>on sale from $649 USD</strong> ($649 USD if you come with a friend, $699 USD if you come solo) and includes everything in the itinerary and all the inclusions listed above. The deposit to secure your spot is $50 USD. You can pay the remainder in 4 payments/instalments at no additional costs before your trip departure via WeTravel.</div></div>
 </div>
 <div class="faq-item reveal">
 <div class="faq-question">Where do I fly into and fly out of?<svg class="faq-arrow" fill="none" height="8" viewbox="0 0 14 8" width="14"><path d="M1 1l6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg></div>
@@ -2385,8 +2423,10 @@ html, body { overflow-x: hidden; }
 <aside class="trip-aside" aria-label="Book ISLAND LIFE Girls Trip">
   <div class="book-card">
     <div class="book-top"><span class="book-kicker">8 Days</span><span class="book-status" id="bookStatus"></span></div>
-    <div class="book-price">from $699 <span>USD total</span></div>
+    <div class="book-price">from $649 <span>USD total</span></div>
+    <div class="book-note">$649 With A Friend · $699 Solo</div>
     <div class="book-note">$50 USD Deposit · Pay in 4, interest-free</div>
+    <div class="bf-chip" id="saleChip" hidden><strong>Sale Price</strong> · full price <s>$899</s><br>Ends in <span class="bf-mini">—</span></div>
     <div class="book-label">Departure</div>
     <div class="book-deps" id="bookDeps" role="group" aria-label="Choose your departure date"></div>
     <button class="wtrvl-checkout_button tge-gold" id="wt-btn-card" data-env="https://www.wetravel.com" data-version="v0.4" data-uid="2374713" data-uuid="6779947278" href="https://www.wetravel.com/checkout_embed?uuid=6779947278">✦ Book Now ✦</button>
@@ -2520,7 +2560,7 @@ html, body { overflow-x: hidden; }
 </footer>
 
 <div class="book-bar" id="bookBar">
-  <div class="book-bar-info"><span class="book-bar-top" id="bookBarTop"></span><span class="book-bar-price">from $699 <span>USD total</span></span></div>
+  <div class="book-bar-info"><span class="book-bar-top" id="bookBarTop"></span><span class="book-bar-price">from $649 <span>USD total</span></span></div>
     <button class="wtrvl-checkout_button nav-cta" id="wt-btn-nav" data-env="https://www.wetravel.com" data-version="v0.4" data-uid="2374713" data-uuid="6779947278" href="https://www.wetravel.com/checkout_embed?uuid=6779947278">BOOK NOW</button>
 </div>
 <div class="moments-lb" id="momentsLb" role="dialog" aria-modal="true" aria-label="Trip photo viewer">
@@ -3020,6 +3060,35 @@ window.TGE_MOMENTS = [
       .catch(function () { err.hidden = false; })
       .then(function () { btn.disabled = false; });
   });
+})();
+</script>
+<script id="tge-sale-timer-js">
+/* ===== Island Life sale countdown: hero banner + booking card chip. Hides itself when the sale ends. ===== */
+(function () {
+  var SALE_END = new Date('2026-12-18T23:59:59+11:00').getTime();   // = Fri 18 Dec 2026, 11:59pm Sydney time
+  var banner = document.getElementById('saleBanner'), chip = document.getElementById('saleChip');
+  if (!banner && !chip) return;
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  try {
+    var local = new Date(SALE_END).toLocaleString(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+    var sydney = Intl.DateTimeFormat().resolvedOptions().timeZone === 'Australia/Sydney';
+    if (!sydney) document.querySelectorAll('.sale-endtime').forEach(function (el) { el.textContent = ' (your time: ' + local + ')'; });
+  } catch (e) {}
+  function tick() {
+    var left = SALE_END - Date.now();
+    if (left <= 0) { if (banner) banner.hidden = true; if (chip) chip.hidden = true; return false; }
+    var d = Math.floor(left / 86400000), h = Math.floor(left / 3600000) % 24, m = Math.floor(left / 60000) % 60, s = Math.floor(left / 1000) % 60;
+    if (banner) {
+      banner.hidden = false;
+      banner.querySelector('[data-u="d"]').textContent = d;
+      banner.querySelector('[data-u="h"]').textContent = pad(h);
+      banner.querySelector('[data-u="m"]').textContent = pad(m);
+      banner.querySelector('[data-u="s"]').textContent = pad(s);
+    }
+    if (chip) { chip.hidden = false; chip.querySelector('.bf-mini').textContent = d + 'd ' + pad(h) + 'h ' + pad(m) + 'm ' + pad(s) + 's'; }
+    return true;
+  }
+  if (tick()) { var t = setInterval(function () { if (!tick()) clearInterval(t); }, 1000); }
 })();
 </script>
 <script id="tge-fx-js">
